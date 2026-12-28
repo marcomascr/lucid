@@ -1,0 +1,101 @@
+{
+  "note": "Validation only. Settings were chosen on these rows, so expect slightly worse results on the test set.",
+  "chosen": [
+    {
+      "quantile": 0.1,
+      "num_leaves": 15,
+      "min_data_in_leaf": 40,
+      "trees": 353,
+      "tune_loss": 0.04128858469765382,
+      "all_losses": [
+        0.04128858469765382,
+        0.0413550711958436,
+        0.04184440204491265
+      ]
+    },
+    {
+      "quantile": 0.5,
+      "num_leaves": 63,
+      "min_data_in_leaf": 80,
+      "trees": 1499,
+      "tune_loss": 0.09172468721984542,
+      "all_losses": [
+        0.09310925858272179,
+        0.09235408706011553,
+        0.09172468721984542
+      ]
+    },
+    {
+      "quantile": 0.9,
+      "num_leaves": 15,
+      "min_data_in_leaf": 40,
+      "trees": 616,
+      "tune_loss": 0.047028369421061415,
+      "all_losses": [
+        0.047028369421061415,
+        0.04765901754231372,
+        0.04799772662203676
+      ]
+    }
+  ],
+  "calibration_margin_log": 0.03388726669978581,
+  "range_before_calibration": 0.7345916795069337,
+  "baseline_median_abs_error": 28857.700000000004,
+  "ridge_only_median_abs_error": 12180.795228432806,
+  "model": {
+    "posts": 5191,
+    "median_abs_error": 11085.262973514582,
+    "median_abs_pct_error": 0.14213710725020307,
+    "inside_range": 0.8090926603737237,
+    "below_range": 0.09728376035445964,
+    "above_range": 0.09362357927181661,
+    "median_range_width": 57314.16727519031
+  },
+  "posts_that_had_pay_in_text": {
+    "posts": 3739,
+    "median_abs_error": 10328.149894886257,
+    "median_abs_pct_error": 0.14040887946730857,
+    "inside_range": 0.8066327895159133,
+    "below_range": 0.10323615940090933,
+    "above_range": 0.09013105108317732,
+    "median_range_width": 55768.047263064465,
+    "baseline_error": 31360.5
+  },
+  "posts_without_pay_in_text": {
+    "posts": 1452,
+    "median_abs_error": 13135.622690677868,
+    "median_abs_pct_error": 0.14801960046077017,
+    "inside_range": 0.8154269972451791,
+    "below_range": 0.08195592286501377,
+    "above_range": 0.10261707988980716,
+    "median_range_width": 60172.18582933224,
+    "baseline_error": 22500.0
+  },
+  "experience_level_hidden": {
+    "posts": 5191,
+    "median_abs_error": 11371.27964075953,
+    "median_abs_pct_error": 0.14888419690838417,
+    "inside_range": 0.8214216913889424,
+    "below_range": 0.0847620882296282,
+    "above_range": 0.0938162203814294,
+    "median_range_width": 59872.025886126576
+  },
+  "location_hidden": {
+    "posts": 5191,
+    "median_abs_error": 11927.902021840593,
+    "median_abs_pct_error": 0.1512604020270367,
+    "inside_range": 0.8117896359083029,
+    "below_range": 0.1005586592178771,
+    "above_range": 0.08765170487382007,
+    "median_range_width": 60532.48190217269
+  },
+  "description_hidden": {
+    "posts": 5191,
+    "median_abs_error": 19935.87648412888,
+    "median_abs_pct_error": 0.261433338374104,
+    "inside_range": 0.5904450009632055,
+    "below_range": 0.19129262184550183,
+    "above_range": 0.21826237719129263,
+    "median_range_width": 55097.49285210705
+  }
+}

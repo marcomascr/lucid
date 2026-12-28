@@ -1,0 +1,94 @@
+{
+  "rules": [
+    {
+      "rule": "Raw rows",
+      "removed": 0,
+      "left": 123849
+    },
+    {
+      "rule": "No salary",
+      "removed": 87776,
+      "left": 36073
+    },
+    {
+      "rule": "Currency is not USD",
+      "removed": 15,
+      "left": 36058
+    },
+    {
+      "rule": "Unknown pay period or half a range",
+      "removed": 0,
+      "left": 36058
+    },
+    {
+      "rule": "No title or no description",
+      "removed": 1,
+      "left": 36057
+    },
+    {
+      "rule": "Below $15,080 a year (usually a wrong pay period)",
+      "removed": 461,
+      "left": 35596
+    },
+    {
+      "rule": "Above $1,000,000 a year (usually a wrong pay period)",
+      "removed": 38,
+      "left": 35558
+    },
+    {
+      "rule": "Range maximum over 3x its minimum",
+      "removed": 310,
+      "left": 35248
+    },
+    {
+      "rule": "Duplicate title, description and location (newest kept)",
+      "removed": 643,
+      "left": 34605
+    }
+  ],
+  "groups": 27918,
+  "posts_in_shared_groups": 9773,
+  "largest_groups": [
+    100,
+    68,
+    45,
+    43,
+    41
+  ],
+  "sets": {
+    "train": 24224,
+    "test": 5190,
+    "calibrate": 2596,
+    "tune": 2595
+  },
+  "salary_percentiles": {
+    "0.05": 35256.0,
+    "0.1": 39520.0,
+    "0.25": 52500.0,
+    "0.5": 82500.0,
+    "0.75": 125000.0,
+    "0.9": 167500.0,
+    "0.95": 200000.0
+  },
+  "categories": {
+    "Healthcare": 4380,
+    "Management and consulting": 4182,
+    "Finance and accounting": 3388,
+    "Sales and retail": 2824,
+    "Unclassified": 2721,
+    "Engineering": 2694,
+    "Software and data": 2419,
+    "Manufacturing and logistics": 2100,
+    "Administrative": 2002,
+    "Construction and trades": 1954,
+    "Marketing and creative": 1825,
+    "IT and support": 981,
+    "Legal": 778,
+    "Hospitality and food": 718,
+    "Human resources": 704,
+    "Customer service": 554,
+    "Education": 381
+  },
+  "level_missing": 0.2252853633867938,
+  "had_pay_in_text": 0.7275538217020662
+}

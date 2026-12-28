@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-27",
+  "train_posts": 24224,
+  "overall": {
+    "posts": 5190,
+    "median_abs_error": 10889.375811464044,
+    "median_abs_pct_error": 0.14562727426518918,
+    "inside_range": 0.797495183044316,
+    "below_range": 0.102504816955684,
+    "above_range": 0.1,
+    "median_range_width": 56560.34149973211,
+    "baseline_median_abs_error": 28650.0,
+    "baseline_median_abs_pct_error": 0.3333333333333333
+  },
+  "error_reduction_95pct_interval": [
+    15820.058495143105,
+    20138.48952776765
+  ],
+  "beats_baseline": true,
+  "slices": {
+    "title known to baseline": {
+      "posts": 1613,
+      "median_abs_error": 9749.61325989876,
+      "median_abs_pct_error": 0.13130110184975105,
+      "inside_range": 0.8121512709237446,
+      "below_range": 0.10477371357718537,
+      "above_range": 0.08307501549907005,
+      "median_range_width": 54149.50701379021,
+      "baseline_median_abs_error": 13200.0,
+      "baseline_median_abs_pct_error": 0.17155461098022215
+    },
+    "title new to baseline": {
+      "posts": 3577,
+      "median_abs_error": 11391.421430496419,
+      "median_abs_pct_error": 0.15092419245478042,
+      "inside_range": 0.7908862175006989,
+      "below_range": 0.1014816885658373,
+      "above_range": 0.10763209393346379,
+      "median_range_width": 57710.64974586539,
+      "baseline_median_abs_error": 36937.5,
+      "baseline_median_abs_pct_error": 0.4271551724137931
+    },
+    "company seen in training": {
+      "posts": 3901,
+      "median_abs_error": 10569.421949663854,
+      "median_abs_pct_error": 0.14304603120636084,
+      "inside_range": 0.802358369648808,
+      "below_range": 0.09612919764163035,
+      "above_range": 0.10151243270956165,
+      "median_range_width": 56076.232957248474,
+      "baseline_median_abs_error": 31062.5,
+      "baseline_median_abs_pct_error": 0.3466666666666667
+    },
+    "company new": {
+      "posts": 1289,
+      "median_abs_error": 12088.088195373603,
+      "median_abs_pct_error": 0.15266667611825194,
+      "inside_range": 0.78277734678045,
+      "below_range": 0.12179984484096198,
+      "above_range": 0.09542280837858805,
+      "median_range_width": 57802.58778621697,
+      "baseline_median_abs_error": 23760.0,
+      "baseline_median_abs_pct_error": 0.2839607201309329
+    },
+    "pay was in the original text": {
+      "posts": 3826,
+      "median_abs_error": 10324.80070471963,
+      "median_abs_pct_error": 0.14604700779996388,
+      "inside_range": 0.7929952953476216,
+      "below_range": 0.10663878724516467,
+      "above_range": 0.1003659174072138,
+      "median_range_width": 53129.67734661822,
+      "baseline_median_abs_error": 31287.3,
+      "baseline_median_abs_pct_error": 0.36389628582672484
+    },
+    "no pay in the original text": {
+      "posts": 1364,
+      "median_abs_error": 12823.816255957834,
+      "median_abs_pct_error": 0.14506396055575993,
+      "inside_range": 0.8101173020527859,
+      "below_range": 0.09090909090909091,
+      "above_range": 0.09897360703812316,
+      "median_range_width": 62408.56196995883,
+      "baseline_median_abs_error": 22500.0,
+      "baseline_median_abs_pct_error": 0.2594366729678639
+    }
+  },
+  "by_category": {
+    "Management and consulting": {
+      "posts": 655,
+      "median_abs_error": 14986.647422776412,
+      "median_abs_pct_error": 0.1504776435112608,
+      "inside_range": 0.8061068702290076,
+      "below_range": 0.09312977099236641,
+      "above_range": 0.10076335877862595,
+      "median_range_width": 68698.53819915207,
+      "baseline_median_abs_error": 30575.0,
+      "baseline_median_abs_pct_error": 0.3311298076923077
+    },
+    "Healthcare": {
+      "posts": 593,
+      "median_abs_error": 11564.108961282924,
+      "median_abs_pct_error": 0.14446108543731553,
+      "inside_range": 0.8026981450252951,
+      "below_range": 0.07419898819561552,
+      "above_range": 0.12310286677908938,
+      "median_range_width": 61633.71167873082,
+      "baseline_median_abs_error": 27256.1,
+      "baseline_median_abs_pct_error": 0.3115416493990883
+    },
+    "Finance and accounting": {
+      "posts": 491,
+      "median_abs_error": 11028.190416140416,
+      "median_abs_pct_error": 0.13130110184975105,
+      "inside_range": 0.8289205702647657,
+      "below_range": 0.07535641547861507,
+      "above_range": 0.09572301425661914,
+      "median_range_width": 56828.273270692574,
+      "baseline_median_abs_error": 19986.499999999993,
+      "baseline_median_abs_pct_error": 0.22413793103448276
+    },
+    "Unclassified": {
+      "posts": 479,
+      "median_abs_error": 9342.645209001028,
+      "median_abs_pct_error": 0.1652428117537066,
+      "inside_range": 0.7390396659707724,
+      "below_range": 0.15866388308977036,
+      "above_range": 0.1022964509394572,
+      "median_range_width": 41066.033773705196,
+      "baseline_median_abs_error": 35062.5,
+      "baseline_median_abs_pct_error": 0.5120747531529432
+    },
+    "Sales and retail": {
+      "posts": 388,
+      "median_abs_error": 10847.230029890263,
+      "median_abs_pct_error": 0.15693556599444614,
+      "inside_range": 0.7628865979381443,
+      "below_range": 0.13917525773195877,
+      "above_range": 0.0979381443298969,
+      "median_range_width": 56881.061790536885,
+      "baseline_median_abs_error": 30292.5,
+      "baseline_median_abs_pct_error": 0.38392857142857145
+    },
+    "Engineering": {
+      "posts": 384,
+      "median_abs_error": 14372.086658108139,
+      "median_abs_pct_error": 0.14361154975421417,
+      "inside_range": 0.8203125,
+      "below_range": 0.09114583333333333,
+      "above_range": 0.08854166666666667,
+      "median_range_width": 64945.034485876226,
+      "baseline_median_abs_error": 28611.0,
+      "baseline_median_abs_pct_error": 0.28136166253101735
+    },
+    "Manufacturing and logistics": {
+      "posts": 382,
+      "median_abs_error": 6052.063798347506,
+      "median_abs_pct_error": 0.12840254369508308,
+      "inside_range": 0.8141361256544503,
+      "below_range": 0.08115183246073299,
+      "above_range": 0.10471204188481675,
+      "median_range_width": 26790.833449508882,
+      "baseline_median_abs_error": 33849.7,
+      "baseline_median_abs_pct_error": 0.46196036468925084
+    },
+    "Software and data": {
+      "posts": 343,
+      "median_abs_error": 17374.55362225008,
+      "median_abs_pct_error": 0.12534205058661413,
+      "inside_range": 0.8338192419825073,
+      "below_range": 0.09037900874635568,
+      "above_range": 0.07580174927113703,
+      "median_range_width": 75408.73279303715,
+      "baseline_median_abs_error": 41937.5,
+      "baseline_median_abs_pct_error": 0.3487847902783222
+    },
+    "Administrative": {
+      "posts": 311,
+      "median_abs_error": 7758.964139607182,
+      "median_abs_pct_error": 0.14644546858615495,
+      "inside_range": 0.7684887459807074,
+      "below_range": 0.1639871382636656,
+      "above_range": 0.06752411575562701,
+      "median_range_width": 37858.021683239036,
+      "baseline_median_abs_error": 24500.0,
+      "baseline_median_abs_pct_error": 0.37777777777777777
+    },
+    "Construction and trades": {
+      "posts": 298,
+      "median_abs_error": 8411.09368397663,
+      "median_abs_pct_error": 0.1518192976908918,
+      "inside_range": 0.7785234899328859,
+      "below_range": 0.08053691275167785,
+      "above_range": 0.14093959731543623,
+      "median_range_width": 39749.16603805148,
+      "baseline_median_abs_error": 22908.4,
+      "baseline_median_abs_pct_error": 0.31849016761926596
+    },
+    "Marketing and creative": {
+      "posts": 273,
+      "median_abs_error": 13182.91060530307,
+      "median_abs_pct_error": 0.16006284497610193,
+      "inside_range": 0.7985347985347986,
+      "below_range": 0.10256410256410256,
+      "above_range": 0.0989010989010989,
+      "median_range_width": 63347.142474987166,
+      "baseline_median_abs_error": 31900.0,
+      "baseline_median_abs_pct_error": 0.34852941176470587
+    },
+    "IT and support": {
+      "posts": 130,
+      "median_abs_error": 15895.425840747972,
+      "median_abs_pct_error": 0.15431608633045768,
+      "inside_range": 0.823076923076923,
+      "below_range": 0.07692307692307693,
+      "above_range": 0.1,
+      "median_range_width": 68109.94248072614,
+      "baseline_median_abs_error": 24093.75,
+      "baseline_median_abs_pct_error": 0.2771585935761442
+    },
+    "Legal": {
+      "posts": 113,
+      "median_abs_error": 18767.045341009827,
+      "median_abs_pct_error": 0.14764510980147308,
+      "inside_range": 0.7964601769911505,
+      "below_range": 0.08849557522123894,
+      "above_range": 0.11504424778761062,
+      "median_range_width": 91269.05117470669,
+      "baseline_median_abs_error": 23760.0,
+      "baseline_median_abs_pct_error": 0.2777173913043478
+    },
+    "Human resources": {
+      "posts": 109,
+      "median_abs_error": 9143.871069334578,
+      "median_abs_pct_error": 0.12639218404665842,
+      "inside_range": 0.8715596330275229,
+      "below_range": 0.05504587155963303,
+      "above_range": 0.07339449541284404,
+      "median_range_width": 55809.83563766007,
+      "baseline_median_abs_error": 20032.5,
+      "baseline_median_abs_pct_error": 0.267742673992674
+    },
+    "Customer service": {
+      "posts": 95,
+      "median_abs_error": 7052.346689461905,
+      "median_abs_pct_error": 0.14002116035733927,
+      "inside_range": 0.8,
+      "below_range": 0.15789473684210525,
+      "above_range": 0.042105263157894736,
+      "median_range_width": 29141.7255249448,
+      "baseline_median_abs_error": 15837.5,
+      "baseline_median_abs_pct_error": 0.2818181818181818
+    },
+    "Hospitality and food": {
+      "posts": 83,
+      "median_abs_error": 6986.283312691019,
+      "median_abs_pct_error": 0.14882802466799624,
+      "inside_range": 0.7349397590361446,
+      "below_range": 0.14457831325301204,
+      "above_range": 0.12048192771084337,
+      "median_range_width": 22816.590454799007,
+      "baseline_median_abs_error": 30750.5,
+      "baseline_median_abs_pct_error": 0.44625
+    },
+    "Education": {
+      "posts": 63,
+      "median_abs_error": 11682.144435340408,
+      "median_abs_pct_error": 0.18118628308321919,
+      "inside_range": 0.7619047619047619,
+      "below_range": 0.1111111111111111,
+      "above_range": 0.12698412698412698,
+      "median_range_width": 46594.799003932625,
+      "baseline_median_abs_error": 23062.5,
+      "baseline_median_abs_pct_error": 0.28579721362229105
+    }
+  }
+}
