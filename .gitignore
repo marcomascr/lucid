@@ -1,0 +1,11 @@
+.DS_Store
+data/raw/
+data/processed/
+.env*
+!.env.example
+.dev.vars
+node_modules/
+.next/
+.wrangler/
+.venv/
+__pycache__/
